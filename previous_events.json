@@ -1,5 +1,103 @@
 [
   {
+    "title": "マンゲキお笑いライブ年末SP",
+    "date": "2026-12-28",
+    "date_text": "2026/12/28(月)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/76767/60795",
+    "prices": [
+      "指定席／前売：￥3,700"
+    ],
+    "open_start_time": "開場 09:40 / 開演 10:00",
+    "is_new": true,
+    "added_id": "20261201080227"
+  },
+  {
+    "title": "マンゲキお笑いライブ年末SP",
+    "date": "2026-12-28",
+    "date_text": "2026/12/28(月)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/76767/60796",
+    "prices": [
+      "指定席／前売：￥3,700"
+    ],
+    "open_start_time": "開場 12:20 / 開演 12:40",
+    "is_new": true,
+    "added_id": "20261201080227"
+  },
+  {
+    "title": "マンゲキお笑いライブ年末SP",
+    "date": "2026-12-28",
+    "date_text": "2026/12/28(月)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/76767/60797",
+    "prices": [
+      "指定席／前売：￥3,700"
+    ],
+    "open_start_time": "開場 15:00 / 開演 15:20",
+    "is_new": true,
+    "added_id": "20261201080227"
+  },
+  {
+    "title": "森ノ宮マンゲキお笑いライブ年末SP",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "森ノ宮よしもと漫才劇場（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/76252/60528",
+    "prices": [
+      "指定席／前売：￥3,000"
+    ],
+    "open_start_time": "開場 10:45 / 開演 11:00",
+    "is_new": true,
+    "added_id": "20261201080227"
+  },
+  {
+    "title": "森ノ宮マンゲキお笑いライブ年末SP",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "森ノ宮よしもと漫才劇場（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/76252/60529",
+    "prices": [
+      "指定席／前売：￥3,000"
+    ],
+    "open_start_time": "開場 13:15 / 開演 13:30",
+    "is_new": true,
+    "added_id": "20261201080227"
+  },
+  {
+    "title": "森ノ宮マンゲキお笑いライブ年末SP",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "森ノ宮よしもと漫才劇場（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/76252/60530",
+    "prices": [
+      "指定席／前売：￥3,000"
+    ],
+    "open_start_time": "開場 15:45 / 開演 16:00",
+    "is_new": true,
+    "added_id": "20261201080227"
+  },
+  {
+    "title": "道頓堀漫才会",
+    "date": "2026-12-02",
+    "date_text": "2026/12/02(水)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "先着発売中",
+    "detail_link": "https://ticket.fany.lol/reception/74185/58793",
+    "prices": [
+      "整理番号付自由席／前売：￥1,800"
+    ],
+    "open_start_time": "開場 18:40 / 開演 19:00",
+    "is_new": true,
+    "added_id": "20261201080227"
+  },
+  {
     "title": "よしもとお笑い森ノ宮劇場 年末年始スペシャル",
     "date": "2026-12-28",
     "date_text": "2026/12/28(月)",
