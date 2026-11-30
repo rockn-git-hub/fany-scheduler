@@ -1,5 +1,65 @@
 [
   {
+    "title": "よしもとお笑い森ノ宮劇場 年末年始スペシャル",
+    "date": "2026-12-28",
+    "date_text": "2026/12/28(月)",
+    "venue": "COOL JAPAN PARK OSAKA TTホール（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/77051/60972",
+    "prices": [
+      "全席指定／前売：￥4,000",
+      "全席指定／前売　学生：￥2,500"
+    ],
+    "open_start_time": "開場 10:30 / 開演 11:00",
+    "is_new": true,
+    "added_id": "20261130200221"
+  },
+  {
+    "title": "よしもとお笑い森ノ宮劇場 年末年始スペシャル",
+    "date": "2026-12-28",
+    "date_text": "2026/12/28(月)",
+    "venue": "COOL JAPAN PARK OSAKA TTホール（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/77051/60973",
+    "prices": [
+      "全席指定／前売：￥4,000",
+      "全席指定／前売　学生：￥2,500"
+    ],
+    "open_start_time": "開場 13:30 / 開演 14:00",
+    "is_new": true,
+    "added_id": "20261130200221"
+  },
+  {
+    "title": "よしもとお笑い森ノ宮劇場 年末年始スペシャル",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "COOL JAPAN PARK OSAKA TTホール（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/77051/60968",
+    "prices": [
+      "全席指定／前売：￥4,000",
+      "全席指定／前売　学生：￥2,500"
+    ],
+    "open_start_time": "開場 10:30 / 開演 11:00",
+    "is_new": true,
+    "added_id": "20261130200221"
+  },
+  {
+    "title": "よしもとお笑い森ノ宮劇場 年末年始スペシャル",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "COOL JAPAN PARK OSAKA TTホール（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/77051/60969",
+    "prices": [
+      "全席指定／前売：￥4,000",
+      "全席指定／前売　学生：￥2,500"
+    ],
+    "open_start_time": "開場 13:30 / 開演 14:00",
+    "is_new": true,
+    "added_id": "20261130200221"
+  },
+  {
     "title": "19時ライブ～UNDER20ネタSP＆吉本新喜劇～",
     "date": "2027-02-04",
     "date_text": "2027/02/04(木)",
@@ -19,7 +79,7 @@
     "date": "2027-01-27",
     "date_text": "2027/01/27(水)",
     "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "不明",
+    "sale_status": "抽選受付中",
     "detail_link": "https://ticket.fany.lol/reception/77166/61226",
     "prices": [
       "指定席／前売：￥1,800"
@@ -273,7 +333,7 @@
       "全席指定／前売：￥4,500"
     ],
     "open_start_time": "",
-    "is_new": true,
+    "is_new": false,
     "added_id": "20261127200159"
   },
   {
@@ -287,7 +347,7 @@
       "全席指定／前売：￥4,500"
     ],
     "open_start_time": "",
-    "is_new": true,
+    "is_new": false,
     "added_id": "20261127200159"
   },
   {
