@@ -43,20 +43,6 @@
     "added_id": "20261202200221"
   },
   {
-    "title": "道頓堀漫才会",
-    "date": "2026-12-02",
-    "date_text": "2026/12/02(水)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "抽選受付終了",
-    "detail_link": "https://ticket.fany.lol/reception/74183/58793",
-    "prices": [
-      "価格取得エラー: Message: \n"
-    ],
-    "open_start_time": "",
-    "is_new": true,
-    "added_id": "20261202200221"
-  },
-  {
     "title": "マンゲキお笑いライブ年末SP",
     "date": "2026-12-28",
     "date_text": "2026/12/28(月)",
@@ -212,7 +198,7 @@
       "全席指定／前売小学生以下：￥1,000"
     ],
     "open_start_time": "開場 18:30 / 開演 19:00",
-    "is_new": true,
+    "is_new": false,
     "added_id": "20261130080236"
   },
   {
