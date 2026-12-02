@@ -1,5 +1,62 @@
 [
   {
+    "title": "19時ライブ～ネタ＆吉本新喜劇～",
+    "date": "2027-02-22",
+    "date_text": "2027/02/22(月)",
+    "venue": "なんばグランド花月（大阪府）",
+    "sale_status": "先着発売中",
+    "detail_link": "https://ticket.fany.lol/reception/77055/60995",
+    "prices": [
+      "全席指定／前売大人：￥3,500",
+      "全席指定／前売小学生以下：￥1,000"
+    ],
+    "open_start_time": "開場 18:30 / 開演 19:00",
+    "is_new": true,
+    "added_id": "20261202200221"
+  },
+  {
+    "title": "漫才×漫才×コント×コント×ミルクボーイ",
+    "date": "2027-01-27",
+    "date_text": "2027/01/27(水)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/77170/61226",
+    "prices": [
+      "指定席／前売：￥1,800"
+    ],
+    "open_start_time": "開場 20:45 / 開演 21:00",
+    "is_new": true,
+    "added_id": "20261202200221"
+  },
+  {
+    "title": "タモンズ寄席『道頓堀多聞会』",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/77321/61272",
+    "prices": [
+      "整理番号付自由席／前売：￥3,500"
+    ],
+    "open_start_time": "開場 18:45 / 開演 19:00",
+    "is_new": true,
+    "added_id": "20261202200221"
+  },
+  {
+    "title": "道頓堀漫才会",
+    "date": "2026-12-02",
+    "date_text": "2026/12/02(水)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/74183/58793",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261202200221"
+  },
+  {
     "title": "マンゲキお笑いライブ年末SP",
     "date": "2026-12-28",
     "date_text": "2026/12/28(月)",
@@ -84,20 +141,6 @@
     "added_id": "20261201080227"
   },
   {
-    "title": "道頓堀漫才会",
-    "date": "2026-12-02",
-    "date_text": "2026/12/02(水)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/74185/58793",
-    "prices": [
-      "整理番号付自由席／当日：￥2,100"
-    ],
-    "open_start_time": "開場 18:40 / 開演 19:00",
-    "is_new": true,
-    "added_id": "20261201080227"
-  },
-  {
     "title": "よしもとお笑い森ノ宮劇場 年末年始スペシャル",
     "date": "2026-12-28",
     "date_text": "2026/12/28(月)",
@@ -169,20 +212,6 @@
       "全席指定／前売小学生以下：￥1,000"
     ],
     "open_start_time": "開場 18:30 / 開演 19:00",
-    "is_new": true,
-    "added_id": "20261130080236"
-  },
-  {
-    "title": "漫才×漫才×コント×コント×ミルクボーイ",
-    "date": "2027-01-27",
-    "date_text": "2027/01/27(水)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "抽選受付中",
-    "detail_link": "https://ticket.fany.lol/reception/77166/61226",
-    "prices": [
-      "指定席／前売：￥1,800"
-    ],
-    "open_start_time": "開場 20:45 / 開演 21:00",
     "is_new": true,
     "added_id": "20261130080236"
   },
@@ -425,7 +454,7 @@
     "date": "2026-12-30",
     "date_text": "2026/12/30(水)",
     "venue": "イオンシネマ京都桂川（京都府）",
-    "sale_status": "抽選受付中",
+    "sale_status": "抽選受付終了",
     "detail_link": "https://ticket.fany.lol/reception/76451/60730",
     "prices": [
       "全席指定／前売：￥4,500"
@@ -439,7 +468,7 @@
     "date": "2026-12-30",
     "date_text": "2026/12/30(水)",
     "venue": "イオンシネマシアタス心斎橋（大阪府）",
-    "sale_status": "抽選受付中",
+    "sale_status": "抽選受付終了",
     "detail_link": "https://ticket.fany.lol/reception/76451/60731",
     "prices": [
       "全席指定／前売：￥4,500"
