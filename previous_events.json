@@ -1,24 +1,38 @@
 [
   {
-    "title": "ネタライブ！YES FUTURE！",
-    "date": "2026-12-07",
-    "date_text": "2026/12/07(月)",
+    "title": "金属・黒帯のダルガラミ",
+    "date": "2027-01-06",
+    "date_text": "2027/01/06(水)",
     "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "抽選受付終了",
-    "detail_link": "https://ticket.fany.lol/reception/73042/58140",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/78150/61737",
     "prices": [
-      "価格取得エラー: Message: \n"
+      "整理番号付自由席／前売：￥2,200"
     ],
-    "open_start_time": "",
+    "open_start_time": "開場 17:15 / 開演 17:30",
     "is_new": true,
-    "added_id": "20261207200221"
+    "added_id": "20261210080256"
+  },
+  {
+    "title": "新春！ますかた一真の道頓堀占い部屋 ～金属バット編～",
+    "date": "2027-01-05",
+    "date_text": "2027/01/05(火)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/78140/61735",
+    "prices": [
+      "整理番号付自由席／前売：￥1,800"
+    ],
+    "open_start_time": "開場 16:45 / 開演 17:00",
+    "is_new": true,
+    "added_id": "20261210080256"
   },
   {
     "title": "マンゲキお笑いライブ年末SP",
     "date": "2026-12-28",
     "date_text": "2026/12/28(月)",
     "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "抽選受付終了",
+    "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/76769/60795",
     "prices": [
       "指定席／前売：￥3,700",
@@ -33,7 +47,7 @@
     "date": "2026-12-28",
     "date_text": "2026/12/28(月)",
     "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "抽選受付終了",
+    "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/76769/60796",
     "prices": [
       "指定席／前売：￥3,700",
@@ -48,7 +62,7 @@
     "date": "2026-12-28",
     "date_text": "2026/12/28(月)",
     "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "抽選受付終了",
+    "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/76769/60797",
     "prices": [
       "指定席／前売：￥3,700",
@@ -63,7 +77,7 @@
     "date": "2026-12-26",
     "date_text": "2026/12/26(土)",
     "venue": "森ノ宮よしもと漫才劇場（大阪府）",
-    "sale_status": "抽選受付終了",
+    "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/76254/60528",
     "prices": [
       "指定席／前売：￥3,000"
@@ -77,7 +91,7 @@
     "date": "2026-12-26",
     "date_text": "2026/12/26(土)",
     "venue": "森ノ宮よしもと漫才劇場（大阪府）",
-    "sale_status": "抽選受付終了",
+    "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/76254/60529",
     "prices": [
       "指定席／前売：￥3,000"
@@ -91,7 +105,7 @@
     "date": "2026-12-26",
     "date_text": "2026/12/26(土)",
     "venue": "森ノ宮よしもと漫才劇場（大阪府）",
-    "sale_status": "抽選受付終了",
+    "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/76254/60530",
     "prices": [
       "指定席／前売：￥3,000"
@@ -817,8 +831,8 @@
     "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/69695/54948",
     "prices": [
-      "全席指定／前売大人：￥3,800",
-      "全席指定／前売小学生以下：￥1,000"
+      "全席指定／当日大人：￥3,800",
+      "全席指定／当日小学生以下：￥1,000"
     ],
     "open_start_time": "開場 18:30 / 開演 19:00",
     "is_new": false,
