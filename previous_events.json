@@ -1,10 +1,24 @@
 [
   {
+    "title": "サンパチライブ",
+    "date": "2026-12-10",
+    "date_text": "2026/12/10(木)",
+    "venue": "なんばグランド花月（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/69693/54948",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261210200223"
+  },
+  {
     "title": "金属・黒帯のダルガラミ",
     "date": "2027-01-06",
     "date_text": "2027/01/06(水)",
     "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "不明",
+    "sale_status": "抽選受付中",
     "detail_link": "https://ticket.fany.lol/reception/78150/61737",
     "prices": [
       "整理番号付自由席／前売：￥2,200"
@@ -18,7 +32,7 @@
     "date": "2027-01-05",
     "date_text": "2027/01/05(火)",
     "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "不明",
+    "sale_status": "抽選受付中",
     "detail_link": "https://ticket.fany.lol/reception/78140/61735",
     "prices": [
       "整理番号付自由席／前売：￥1,800"
@@ -822,21 +836,6 @@
     "open_start_time": "開場 20:45 / 開演 21:00",
     "is_new": false,
     "added_id": "20261105095901"
-  },
-  {
-    "title": "サンパチライブ",
-    "date": "2026-12-10",
-    "date_text": "2026/12/10(木)",
-    "venue": "なんばグランド花月（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/69695/54948",
-    "prices": [
-      "全席指定／当日大人：￥3,800",
-      "全席指定／当日小学生以下：￥1,000"
-    ],
-    "open_start_time": "開場 18:30 / 開演 19:00",
-    "is_new": false,
-    "added_id": "20261006035431"
   },
   {
     "title": "19時ライブ～ネタ＆吉本新喜劇～",
