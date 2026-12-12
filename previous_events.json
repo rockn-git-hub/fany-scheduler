@@ -1,5 +1,33 @@
 [
   {
+    "title": "『DAIBAKUSHOW 2026』　第二部　ライブビューイング",
+    "date": "2026-12-30",
+    "date_text": "2026/12/30(水)",
+    "venue": "イオンシネマ京都桂川（京都府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/76454/60730",
+    "prices": [
+      "全席指定／前売：￥4,500"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261213080251"
+  },
+  {
+    "title": "『DAIBAKUSHOW 2026』　第二部　ライブビューイング",
+    "date": "2026-12-30",
+    "date_text": "2026/12/30(水)",
+    "venue": "イオンシネマシアタス心斎橋（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/76454/60731",
+    "prices": [
+      "全席指定／前売：￥4,500"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261213080251"
+  },
+  {
     "title": "金属・黒帯のダルガラミ",
     "date": "2027-01-06",
     "date_text": "2027/01/06(水)",
@@ -565,34 +593,6 @@
     "added_id": "20261128200215"
   },
   {
-    "title": "『DAIBAKUSHOW 2026』　第二部　ライブビューイング",
-    "date": "2026-12-30",
-    "date_text": "2026/12/30(水)",
-    "venue": "イオンシネマ京都桂川（京都府）",
-    "sale_status": "抽選受付終了",
-    "detail_link": "https://ticket.fany.lol/reception/76451/60730",
-    "prices": [
-      "全席指定／前売：￥4,500"
-    ],
-    "open_start_time": "",
-    "is_new": false,
-    "added_id": "20261127200159"
-  },
-  {
-    "title": "『DAIBAKUSHOW 2026』　第二部　ライブビューイング",
-    "date": "2026-12-30",
-    "date_text": "2026/12/30(水)",
-    "venue": "イオンシネマシアタス心斎橋（大阪府）",
-    "sale_status": "抽選受付終了",
-    "detail_link": "https://ticket.fany.lol/reception/76451/60731",
-    "prices": [
-      "全席指定／前売：￥4,500"
-    ],
-    "open_start_time": "",
-    "is_new": false,
-    "added_id": "20261127200159"
-  },
-  {
     "title": "「金属バットのトークライブ」11",
     "date": "2026-12-28",
     "date_text": "2026/12/28(月)",
@@ -628,7 +628,7 @@
     "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/74874/59462",
     "prices": [
-      "整理番号付自由席／前売：￥2,000"
+      "整理番号付自由席／当日：￥2,500"
     ],
     "open_start_time": "開場 20:45 / 開演 21:00",
     "is_new": false,
@@ -642,7 +642,7 @@
     "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/74423/58950",
     "prices": [
-      "指定席／前売：￥1,800"
+      "指定席／当日：￥2,100"
     ],
     "open_start_time": "開場 19:15 / 開演 19:30",
     "is_new": false,
