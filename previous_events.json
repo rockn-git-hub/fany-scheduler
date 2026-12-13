@@ -1,5 +1,33 @@
 [
   {
+    "title": "漫才×漫才×コント×コント×たくろう",
+    "date": "2026-12-13",
+    "date_text": "2026/12/13(日)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/74421/58950",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261213200252"
+  },
+  {
+    "title": "大喜利大集合 ～ハゲ・ヒゲ・ロン毛大集合～",
+    "date": "2026-12-13",
+    "date_text": "2026/12/13(日)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/74872/59462",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261213200252"
+  },
+  {
     "title": "『DAIBAKUSHOW 2026』　第二部　ライブビューイング",
     "date": "2026-12-30",
     "date_text": "2026/12/30(水)",
@@ -619,34 +647,6 @@
     "open_start_time": "開場 19:00 / 開演 19:30",
     "is_new": false,
     "added_id": "20261124200147"
-  },
-  {
-    "title": "大喜利大集合 ～ハゲ・ヒゲ・ロン毛大集合～",
-    "date": "2026-12-13",
-    "date_text": "2026/12/13(日)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/74874/59462",
-    "prices": [
-      "整理番号付自由席／当日：￥2,500"
-    ],
-    "open_start_time": "開場 20:45 / 開演 21:00",
-    "is_new": false,
-    "added_id": "20261120200143"
-  },
-  {
-    "title": "漫才×漫才×コント×コント×たくろう",
-    "date": "2026-12-13",
-    "date_text": "2026/12/13(日)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/74423/58950",
-    "prices": [
-      "指定席／当日：￥2,100"
-    ],
-    "open_start_time": "開場 19:15 / 開演 19:30",
-    "is_new": false,
-    "added_id": "20261112200156"
   },
   {
     "title": "よしもとお笑いレストラン",
