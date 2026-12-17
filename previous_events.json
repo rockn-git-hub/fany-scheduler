@@ -1,16 +1,86 @@
 [
   {
+    "title": "金属バットの声流電刹ライブ2027",
+    "date": "2027-03-08",
+    "date_text": "2027/03/08(月)",
+    "venue": "COOL JAPAN PARK OSAKA TTホール（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/78831/62460",
+    "prices": [
+      "全席指定／前売：￥3,500"
+    ],
+    "open_start_time": "開場 18:30 / 開演 19:30",
+    "is_new": true,
+    "added_id": "20261218080310"
+  },
+  {
+    "title": "「金属バットのトークライブ」12",
+    "date": "2027-01-24",
+    "date_text": "2027/01/24(日)",
+    "venue": "YES THEATER（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/78972/62576",
+    "prices": [
+      "全席指定／前売：￥2,500"
+    ],
+    "open_start_time": "開場 17:30 / 開演 18:00",
+    "is_new": true,
+    "added_id": "20261218080310"
+  },
+  {
+    "title": "想像サークル",
+    "date": "2027-01-11",
+    "date_text": "2027/01/11(月・祝)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/78772/62442",
+    "prices": [
+      "整理番号付自由席／前売：￥2,000"
+    ],
+    "open_start_time": "開場 14:15 / 開演 14:30",
+    "is_new": true,
+    "added_id": "20261218080310"
+  },
+  {
+    "title": "大喜利大集合 ～ハゲ・ヒゲ・ロン毛大集合～",
+    "date": "2027-01-06",
+    "date_text": "2027/01/06(水)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/78769/62441",
+    "prices": [
+      "整理番号付自由席／前売：￥2,000"
+    ],
+    "open_start_time": "開場 20:40 / 開演 21:00",
+    "is_new": true,
+    "added_id": "20261218080310"
+  },
+  {
+    "title": "久馬歩責任編集 月刊コント 師走号",
+    "date": "2026-12-18",
+    "date_text": "2026/12/18(金)",
+    "venue": "COOL JAPAN PARK OSAKA SSホール（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/73673/58454",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261218080310"
+  },
+  {
     "title": "『DAIBAKUSHOW 2026』　第二部　ライブビューイング",
     "date": "2026-12-30",
     "date_text": "2026/12/30(水)",
     "venue": "イオンシネマ京都桂川（京都府）",
-    "sale_status": "抽選受付終了",
+    "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/76454/60730",
     "prices": [
       "全席指定／前売：￥4,500"
     ],
     "open_start_time": "",
-    "is_new": true,
+    "is_new": false,
     "added_id": "20261213080251"
   },
   {
@@ -18,13 +88,13 @@
     "date": "2026-12-30",
     "date_text": "2026/12/30(水)",
     "venue": "イオンシネマシアタス心斎橋（大阪府）",
-    "sale_status": "抽選受付終了",
+    "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/76454/60731",
     "prices": [
       "全席指定／前売：￥4,500"
     ],
     "open_start_time": "",
-    "is_new": true,
+    "is_new": false,
     "added_id": "20261213080251"
   },
   {
@@ -38,7 +108,7 @@
       "整理番号付自由席／前売：￥2,200"
     ],
     "open_start_time": "開場 17:15 / 開演 17:30",
-    "is_new": true,
+    "is_new": false,
     "added_id": "20261212200232"
   },
   {
@@ -52,7 +122,7 @@
       "整理番号付自由席／前売：￥1,800"
     ],
     "open_start_time": "開場 16:45 / 開演 17:00",
-    "is_new": true,
+    "is_new": false,
     "added_id": "20261212200232"
   },
   {
@@ -66,7 +136,7 @@
       "整理番号付自由席／前売：￥1,500"
     ],
     "open_start_time": "開場 16:45 / 開演 17:00",
-    "is_new": true,
+    "is_new": false,
     "added_id": "20261212200232"
   },
   {
@@ -640,20 +710,6 @@
     "open_start_time": "開場 11:30 / 開演 12:00",
     "is_new": false,
     "added_id": "20261111080228"
-  },
-  {
-    "title": "久馬歩責任編集 月刊コント 師走号",
-    "date": "2026-12-18",
-    "date_text": "2026/12/18(金)",
-    "venue": "COOL JAPAN PARK OSAKA SSホール（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/73675/58454",
-    "prices": [
-      "全席指定／前売：￥3,500"
-    ],
-    "open_start_time": "開場 18:45 / 開演 19:00",
-    "is_new": false,
-    "added_id": "20261107200155"
   },
   {
     "title": "19時ライブ～ネタ＆吉本新喜劇～",
