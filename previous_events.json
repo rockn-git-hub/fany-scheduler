@@ -1,5 +1,89 @@
 [
   {
+    "title": "想像サークル",
+    "date": "2027-01-11",
+    "date_text": "2027/01/11(月・祝)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/78788/62442",
+    "prices": [
+      "整理番号付自由席／前売：￥2,000"
+    ],
+    "open_start_time": "開場 14:15 / 開演 14:30",
+    "is_new": true,
+    "added_id": "20261220200314"
+  },
+  {
+    "title": "大喜利大集合 ～ハゲ・ヒゲ・ロン毛大集合～",
+    "date": "2027-01-06",
+    "date_text": "2027/01/06(水)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/78785/62441",
+    "prices": [
+      "整理番号付自由席／前売：￥2,000"
+    ],
+    "open_start_time": "開場 20:40 / 開演 21:00",
+    "is_new": true,
+    "added_id": "20261220200314"
+  },
+  {
+    "title": "よしもとお笑いレストラン",
+    "date": "2026-12-20",
+    "date_text": "2026/12/20(日)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/72936/58120",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261220200314"
+  },
+  {
+    "title": "マンゲキお笑いライブ年末SP",
+    "date": "2026-12-20",
+    "date_text": "2026/12/20(日)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/72670/56538",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261220200314"
+  },
+  {
+    "title": "マンゲキお笑いライブ年末SP",
+    "date": "2026-12-20",
+    "date_text": "2026/12/20(日)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/72670/56539",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261220200314"
+  },
+  {
+    "title": "大阪アングラ計画",
+    "date": "2026-12-20",
+    "date_text": "2026/12/20(日)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/72705/56676",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261220200314"
+  },
+  {
     "title": "マンゲキお笑いライブ年末SP",
     "date": "2026-12-20",
     "date_text": "2026/12/20(日)",
@@ -38,34 +122,6 @@
       "全席指定／前売：￥2,500"
     ],
     "open_start_time": "開場 17:30 / 開演 18:00",
-    "is_new": true,
-    "added_id": "20261218080310"
-  },
-  {
-    "title": "想像サークル",
-    "date": "2027-01-11",
-    "date_text": "2027/01/11(月・祝)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "抽選受付中",
-    "detail_link": "https://ticket.fany.lol/reception/78772/62442",
-    "prices": [
-      "整理番号付自由席／前売：￥2,000"
-    ],
-    "open_start_time": "開場 14:15 / 開演 14:30",
-    "is_new": true,
-    "added_id": "20261218080310"
-  },
-  {
-    "title": "大喜利大集合 ～ハゲ・ヒゲ・ロン毛大集合～",
-    "date": "2027-01-06",
-    "date_text": "2027/01/06(水)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "抽選受付中",
-    "detail_link": "https://ticket.fany.lol/reception/78769/62441",
-    "prices": [
-      "整理番号付自由席／前売：￥2,000"
-    ],
-    "open_start_time": "開場 20:40 / 開演 21:00",
     "is_new": true,
     "added_id": "20261218080310"
   },
@@ -691,27 +747,6 @@
     "added_id": "20261124200147"
   },
   {
-    "title": "よしもとお笑いレストラン",
-    "date": "2026-12-20",
-    "date_text": "2026/12/20(日)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/72938/58120",
-    "prices": [
-      "整理番号付自由席／当日　バーガー付：￥4,600",
-      "整理番号付自由席／当日　ロコモコ付：￥4,400",
-      "整理番号付自由席／当日　唐揚げBOWL付：￥4,400",
-      "整理番号付自由席／当日　唐揚げ串付：￥3,900",
-      "整理番号付自由席／当日　ポテト(L)付：￥3,900",
-      "整理番号付自由席／当日　ワンドリンク付：￥3,800",
-      "整理番号付自由席／当日　チュロス付：￥3,700",
-      "整理番号付自由席／当日：￥3,500"
-    ],
-    "open_start_time": "開場 11:30 / 開演 12:00",
-    "is_new": false,
-    "added_id": "20261111080228"
-  },
-  {
     "title": "19時ライブ～ネタ＆吉本新喜劇～",
     "date": "2027-01-08",
     "date_text": "2027/01/08(金)",
@@ -809,51 +844,6 @@
       "立見（整理番号）／前売：￥2,000"
     ],
     "open_start_time": "開場 19:00 / 開演 19:15",
-    "is_new": false,
-    "added_id": "20261105095901"
-  },
-  {
-    "title": "マンゲキお笑いライブ年末SP",
-    "date": "2026-12-20",
-    "date_text": "2026/12/20(日)",
-    "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/72672/56538",
-    "prices": [
-      "指定席／当日：￥4,000",
-      "立見（整理番号）／当日：￥4,000"
-    ],
-    "open_start_time": "開場 12:20 / 開演 12:40",
-    "is_new": false,
-    "added_id": "20261105095901"
-  },
-  {
-    "title": "マンゲキお笑いライブ年末SP",
-    "date": "2026-12-20",
-    "date_text": "2026/12/20(日)",
-    "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/72672/56539",
-    "prices": [
-      "指定席／当日：￥4,000",
-      "立見（整理番号）／当日：￥4,000"
-    ],
-    "open_start_time": "開場 15:00 / 開演 15:20",
-    "is_new": false,
-    "added_id": "20261105095901"
-  },
-  {
-    "title": "大阪アングラ計画",
-    "date": "2026-12-20",
-    "date_text": "2026/12/20(日)",
-    "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/72813/56676",
-    "prices": [
-      "指定席／当日：￥2,300",
-      "立見（整理番号）／当日：￥2,300"
-    ],
-    "open_start_time": "開場 17:45 / 開演 18:00",
     "is_new": false,
     "added_id": "20261105095901"
   },
