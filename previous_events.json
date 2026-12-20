@@ -28,76 +28,6 @@
     "added_id": "20261220200314"
   },
   {
-    "title": "よしもとお笑いレストラン",
-    "date": "2026-12-20",
-    "date_text": "2026/12/20(日)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "抽選受付終了",
-    "detail_link": "https://ticket.fany.lol/reception/72936/58120",
-    "prices": [
-      "価格取得エラー: Message: \n"
-    ],
-    "open_start_time": "",
-    "is_new": true,
-    "added_id": "20261220200314"
-  },
-  {
-    "title": "マンゲキお笑いライブ年末SP",
-    "date": "2026-12-20",
-    "date_text": "2026/12/20(日)",
-    "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "抽選受付終了",
-    "detail_link": "https://ticket.fany.lol/reception/72670/56538",
-    "prices": [
-      "価格取得エラー: Message: \n"
-    ],
-    "open_start_time": "",
-    "is_new": true,
-    "added_id": "20261220200314"
-  },
-  {
-    "title": "マンゲキお笑いライブ年末SP",
-    "date": "2026-12-20",
-    "date_text": "2026/12/20(日)",
-    "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "抽選受付終了",
-    "detail_link": "https://ticket.fany.lol/reception/72670/56539",
-    "prices": [
-      "価格取得エラー: Message: \n"
-    ],
-    "open_start_time": "",
-    "is_new": true,
-    "added_id": "20261220200314"
-  },
-  {
-    "title": "大阪アングラ計画",
-    "date": "2026-12-20",
-    "date_text": "2026/12/20(日)",
-    "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "抽選受付終了",
-    "detail_link": "https://ticket.fany.lol/reception/72705/56676",
-    "prices": [
-      "価格取得エラー: Message: \n"
-    ],
-    "open_start_time": "",
-    "is_new": true,
-    "added_id": "20261220200314"
-  },
-  {
-    "title": "マンゲキお笑いライブ年末SP",
-    "date": "2026-12-20",
-    "date_text": "2026/12/20(日)",
-    "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "抽選受付終了",
-    "detail_link": "https://ticket.fany.lol/reception/72670/56537",
-    "prices": [
-      "価格取得エラー: Message: \n"
-    ],
-    "open_start_time": "",
-    "is_new": true,
-    "added_id": "20261220080240"
-  },
-  {
     "title": "金属バットの声流電刹ライブ2027",
     "date": "2027-03-08",
     "date_text": "2027/03/08(月)",
@@ -840,8 +770,8 @@
     "sale_status": "先着発売中",
     "detail_link": "https://ticket.fany.lol/reception/72814/56675",
     "prices": [
-      "指定席／前売：￥2,000",
-      "立見（整理番号）／前売：￥2,000"
+      "指定席／当日：￥2,300",
+      "立見（整理番号）／当日：￥2,300"
     ],
     "open_start_time": "開場 19:00 / 開演 19:15",
     "is_new": false,
