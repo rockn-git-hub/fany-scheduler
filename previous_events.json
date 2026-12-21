@@ -1,5 +1,33 @@
 [
   {
+    "title": "「金属バットのトークライブ」12",
+    "date": "2027-01-24",
+    "date_text": "2027/01/24(日)",
+    "venue": "YES THEATER（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/78974/62576",
+    "prices": [
+      "全席指定／前売：￥2,500"
+    ],
+    "open_start_time": "開場 17:30 / 開演 18:00",
+    "is_new": true,
+    "added_id": "20261221200212"
+  },
+  {
+    "title": "新ネタライブ!!ハイキック寄席!!",
+    "date": "2026-12-21",
+    "date_text": "2026/12/21(月)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/72706/56675",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261221200212"
+  },
+  {
     "title": "想像サークル",
     "date": "2027-01-11",
     "date_text": "2027/01/11(月・祝)",
@@ -38,21 +66,7 @@
       "全席指定／前売：￥3,500"
     ],
     "open_start_time": "開場 18:30 / 開演 19:30",
-    "is_new": true,
-    "added_id": "20261218080310"
-  },
-  {
-    "title": "「金属バットのトークライブ」12",
-    "date": "2027-01-24",
-    "date_text": "2027/01/24(日)",
-    "venue": "YES THEATER（大阪府）",
-    "sale_status": "抽選受付中",
-    "detail_link": "https://ticket.fany.lol/reception/78972/62576",
-    "prices": [
-      "全席指定／前売：￥2,500"
-    ],
-    "open_start_time": "開場 17:30 / 開演 18:00",
-    "is_new": true,
+    "is_new": false,
     "added_id": "20261218080310"
   },
   {
@@ -759,21 +773,6 @@
       "全席指定／前売：￥3,500"
     ],
     "open_start_time": "開場 19:45 / 開演 20:15",
-    "is_new": false,
-    "added_id": "20261105095901"
-  },
-  {
-    "title": "新ネタライブ!!ハイキック寄席!!",
-    "date": "2026-12-21",
-    "date_text": "2026/12/21(月)",
-    "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/72814/56675",
-    "prices": [
-      "指定席／当日：￥2,300",
-      "立見（整理番号）／当日：￥2,300"
-    ],
-    "open_start_time": "開場 19:00 / 開演 19:15",
     "is_new": false,
     "added_id": "20261105095901"
   },
