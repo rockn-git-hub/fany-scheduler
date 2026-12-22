@@ -1,5 +1,19 @@
 [
   {
+    "title": "Kiwami極LIVE",
+    "date": "2026-12-22",
+    "date_text": "2026/12/22(火)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/72650/56515",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261222200214"
+  },
+  {
     "title": "「金属バットのトークライブ」12",
     "date": "2027-01-24",
     "date_text": "2027/01/24(日)",
@@ -106,20 +120,6 @@
     "detail_link": "https://ticket.fany.lol/reception/78142/61735",
     "prices": [
       "整理番号付自由席／前売：￥1,800"
-    ],
-    "open_start_time": "開場 16:45 / 開演 17:00",
-    "is_new": false,
-    "added_id": "20261212200232"
-  },
-  {
-    "title": "Kiwami極LIVE",
-    "date": "2026-12-22",
-    "date_text": "2026/12/22(火)",
-    "venue": "よしもと漫才劇場（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/72658/56515",
-    "prices": [
-      "整理番号付自由席／当日：￥1,800"
     ],
     "open_start_time": "開場 16:45 / 開演 17:00",
     "is_new": false,
@@ -767,7 +767,7 @@
     "date": "2026-12-22",
     "date_text": "2026/12/22(火)",
     "venue": "なんばグランド花月（大阪府）",
-    "sale_status": "先着発売中",
+    "sale_status": "先着発売終了",
     "detail_link": "https://ticket.fany.lol/reception/69865/55002",
     "prices": [
       "全席指定／当日大人：￥3,500",
