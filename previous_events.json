@@ -1,5 +1,61 @@
 [
   {
+    "title": "マンゲキお笑いライブSP",
+    "date": "2027-02-23",
+    "date_text": "2027/02/23(火・祝)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/79875/62957",
+    "prices": [
+      "指定席／前売：￥3,200"
+    ],
+    "open_start_time": "開場 09:40 / 開演 10:00",
+    "is_new": true,
+    "added_id": "20261225080227"
+  },
+  {
+    "title": "マンゲキお笑いライブSP",
+    "date": "2027-02-23",
+    "date_text": "2027/02/23(火・祝)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/79875/62958",
+    "prices": [
+      "指定席／前売：￥3,200"
+    ],
+    "open_start_time": "開場 12:20 / 開演 12:40",
+    "is_new": true,
+    "added_id": "20261225080227"
+  },
+  {
+    "title": "マンゲキお笑いライブSP",
+    "date": "2027-02-23",
+    "date_text": "2027/02/23(火・祝)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/79875/62959",
+    "prices": [
+      "指定席／前売：￥3,200"
+    ],
+    "open_start_time": "開場 15:00 / 開演 15:20",
+    "is_new": true,
+    "added_id": "20261225080227"
+  },
+  {
+    "title": "新ネタライブ!!ハイキック寄席!!",
+    "date": "2027-02-01",
+    "date_text": "2027/02/01(月)",
+    "venue": "よしもと漫才劇場（大阪府）",
+    "sale_status": "不明",
+    "detail_link": "https://ticket.fany.lol/reception/79855/63069",
+    "prices": [
+      "指定席／前売：￥2,000"
+    ],
+    "open_start_time": "開場 17:30 / 開演 17:45",
+    "is_new": true,
+    "added_id": "20261225080227"
+  },
+  {
     "title": "よしもとお笑いレストラン 新喜劇プラス",
     "date": "2027-01-17",
     "date_text": "2027/01/17(日)",
