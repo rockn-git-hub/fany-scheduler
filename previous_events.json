@@ -1,5 +1,90 @@
 [
   {
+    "title": "金属バットの声流電刹ライブ2027",
+    "date": "2027-03-08",
+    "date_text": "2027/03/08(月)",
+    "venue": "COOL JAPAN PARK OSAKA TTホール（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/78833/62460",
+    "prices": [
+      "全席指定／前売：￥3,500",
+      "注釈付指定席／前売：￥3,500"
+    ],
+    "open_start_time": "開場 18:30 / 開演 19:30",
+    "is_new": true,
+    "added_id": "20261226200325"
+  },
+  {
+    "title": "森ノ宮マンゲキお笑いライブ年末SP",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "森ノ宮よしもと漫才劇場（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/76252/60528",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261226200325"
+  },
+  {
+    "title": "年末！よしもとお笑いレストラン",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/74304/58849",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261226200325"
+  },
+  {
+    "title": "森ノ宮マンゲキお笑いライブ年末SP",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "森ノ宮よしもと漫才劇場（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/76252/60529",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261226200325"
+  },
+  {
+    "title": "森ノ宮マンゲキお笑いライブ年末SP",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "森ノ宮よしもと漫才劇場（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/76252/60530",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261226200325"
+  },
+  {
+    "title": "タモンズ寄席『道頓堀多聞会』",
+    "date": "2026-12-26",
+    "date_text": "2026/12/26(土)",
+    "venue": "よしもと道頓堀シアター（大阪府）",
+    "sale_status": "抽選受付終了",
+    "detail_link": "https://ticket.fany.lol/reception/77319/61272",
+    "prices": [
+      "価格取得エラー: Message: \n"
+    ],
+    "open_start_time": "",
+    "is_new": true,
+    "added_id": "20261226200325"
+  },
+  {
     "title": "マンゲキお笑いライブSP",
     "date": "2027-02-23",
     "date_text": "2027/02/23(火・祝)",
@@ -117,20 +202,6 @@
     "open_start_time": "開場 20:40 / 開演 21:00",
     "is_new": false,
     "added_id": "20261220200314"
-  },
-  {
-    "title": "金属バットの声流電刹ライブ2027",
-    "date": "2027-03-08",
-    "date_text": "2027/03/08(月)",
-    "venue": "COOL JAPAN PARK OSAKA TTホール（大阪府）",
-    "sale_status": "抽選受付中",
-    "detail_link": "https://ticket.fany.lol/reception/78831/62460",
-    "prices": [
-      "全席指定／前売：￥3,500"
-    ],
-    "open_start_time": "開場 18:30 / 開演 19:30",
-    "is_new": false,
-    "added_id": "20261218080310"
   },
   {
     "title": "『DAIBAKUSHOW 2026』　第二部　ライブビューイング",
@@ -252,27 +323,6 @@
     "added_id": "20261212080234"
   },
   {
-    "title": "年末！よしもとお笑いレストラン",
-    "date": "2026-12-26",
-    "date_text": "2026/12/26(土)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/74306/58849",
-    "prices": [
-      "整理番号付自由席／当日　バーガー付：￥4,600",
-      "整理番号付自由席／当日　ロコモコ付：￥4,400",
-      "整理番号付自由席／当日　唐揚げBOWL付：￥4,400",
-      "整理番号付自由席／当日　唐揚げ串付：￥3,900",
-      "整理番号付自由席／当日　ポテト(L)付：￥3,900",
-      "整理番号付自由席／当日　ワンドリンク付：￥3,800",
-      "整理番号付自由席／当日　チュロス付：￥3,700",
-      "整理番号付自由席／当日：￥3,500"
-    ],
-    "open_start_time": "開場 11:30 / 開演 12:00",
-    "is_new": false,
-    "added_id": "20261212080234"
-  },
-  {
     "title": "マンゲキお笑いライブ年末SP",
     "date": "2026-12-28",
     "date_text": "2026/12/28(月)",
@@ -318,48 +368,6 @@
     "added_id": "20261203200222"
   },
   {
-    "title": "森ノ宮マンゲキお笑いライブ年末SP",
-    "date": "2026-12-26",
-    "date_text": "2026/12/26(土)",
-    "venue": "森ノ宮よしもと漫才劇場（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/76254/60528",
-    "prices": [
-      "指定席／当日：￥3,300"
-    ],
-    "open_start_time": "開場 10:45 / 開演 11:00",
-    "is_new": false,
-    "added_id": "20261203200222"
-  },
-  {
-    "title": "森ノ宮マンゲキお笑いライブ年末SP",
-    "date": "2026-12-26",
-    "date_text": "2026/12/26(土)",
-    "venue": "森ノ宮よしもと漫才劇場（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/76254/60529",
-    "prices": [
-      "指定席／当日：￥3,300"
-    ],
-    "open_start_time": "開場 13:15 / 開演 13:30",
-    "is_new": false,
-    "added_id": "20261203200222"
-  },
-  {
-    "title": "森ノ宮マンゲキお笑いライブ年末SP",
-    "date": "2026-12-26",
-    "date_text": "2026/12/26(土)",
-    "venue": "森ノ宮よしもと漫才劇場（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/76254/60530",
-    "prices": [
-      "指定席／当日：￥3,300"
-    ],
-    "open_start_time": "開場 15:45 / 開演 16:00",
-    "is_new": false,
-    "added_id": "20261203200222"
-  },
-  {
     "title": "19時ライブ～ネタ＆吉本新喜劇～",
     "date": "2027-02-22",
     "date_text": "2027/02/22(月)",
@@ -385,20 +393,6 @@
       "指定席／前売：￥1,800"
     ],
     "open_start_time": "開場 20:45 / 開演 21:00",
-    "is_new": false,
-    "added_id": "20261202200221"
-  },
-  {
-    "title": "タモンズ寄席『道頓堀多聞会』",
-    "date": "2026-12-26",
-    "date_text": "2026/12/26(土)",
-    "venue": "よしもと道頓堀シアター（大阪府）",
-    "sale_status": "先着発売中",
-    "detail_link": "https://ticket.fany.lol/reception/77321/61272",
-    "prices": [
-      "整理番号付自由席／当日：￥4,000"
-    ],
-    "open_start_time": "開場 18:45 / 開演 19:00",
     "is_new": false,
     "added_id": "20261202200221"
   },
